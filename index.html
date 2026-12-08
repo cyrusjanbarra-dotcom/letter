@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From Cyrus💜</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="hearts" id="hearts"></div>
+
+  <main class="container">
+
+    <section id="welcome" class="page active">
+      <div class="badge">A LITTLE MESSAGE FOR YOU 💌</div>
+
+      <h1>Hiiii, Loriannn!</h1>
+      <p class="subtitle">There's something I've been wanting to tell you...</p>
+
+      <div class="envelope-area" id="openEnvelope">
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-preview"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="heart-seal">♥</div>
+        </div>
+      </div>
+
+      <p class="instruction">Click the envelope to open it!</p>
+      <button id="openButton" class="main-btn">Open My Letter ♡</button>
+    </section>
+
+    <section id="letterPage" class="page">
+      <div class="letter-paper">
+
+        <div class="letter-header">
+          <span>A LETTER FOR YOU</span>
+          <span>♡</span>
+        </div>
+
+        <h2>Dear Loriannn,</h2>
+
+        <div class="writing-area">
+          <svg id="penSvg" viewBox="0 0 500 45" preserveAspectRatio="none">
+            <path id="penPath"
+              d="M5 35 Q15 5 25 30 T50 25 T75 30 T100 20 T125 30 T150 20 T175 30 T200 20 T225 30 T250 20 T275 30 T300 20 T325 30 T350 20 T375 30 T400 20 T425 30 T450 20 T480 30"
+              fill="none"
+              stroke="#8251b5"
+              stroke-width="2"
+              stroke-linecap="round"/>
+          </svg>
+
+          <div id="confession" class="confession"></div>
+        </div>
+
+        <div class="signature">
+          <p>From </p>
+          <span>Cyyy♡</span>
+        </div>
+
+        <div class="letter-footer">
+          <p>💜 Thank you for reading.</p>
+          <button id="revealButton" class="secondary-btn">Finish writing</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="ending" class="page">
+      <div class="ending-card">
+        <div class="big-heart">💜</div>
+        <h1>That's all for now!</h1>
+        <p>Thank you for taking the time to read my letter.</p>
+        <p class="ending-small">Whatever your answer is, I'll respect it.</p>
+        <button class="main-btn" onclick="restartWebsite()">Read Again ♡</button>
+      </div>
+    </section>
+
+  </main>
+
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="Aphrodite - The Ridleys (Lyrics).mp3" type="audio/mpeg">
+    </audio>    
+
+  <script src="script.js"></script>
+</body>
+</html>
