@@ -1,91 +1,105 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>From Cyrus💜</title>
+  <meta name="theme-color" content="#a33fe0">
+  <title>A Letter for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-
-  <div class="hearts" id="hearts"></div>
-
-  <main class="container">
-
-    <section id="welcome" class="page active">
-      <div class="badge">A LITTLE MESSAGE FOR YOU 💌</div>
-
-      <h1>Hiiii, Loriannn!</h1>
-      <p class="subtitle">There's something I've been wanting to tell you...</p>
-
-      <div class="envelope-area" id="openEnvelope">
-        <div class="envelope">
-          <div class="envelope-back"></div>
-          <div class="letter-preview"></div>
-          <div class="envelope-front"></div>
-          <div class="envelope-flap"></div>
-          <div class="heart-seal">♥</div>
-        </div>
+  <main id="experience">
+    <!-- 1. Gift invitation -->
+    <section class="screen active" id="invitation" aria-label="Gift invitation">
+      <img class="screen-art" src="invitation.webp" alt="">
+      <div class="hotspot-buttons" aria-label="Choose whether to open the gift">
+        <button class="hotspot yes-hotspot" id="yesButton" aria-label="Yes, open the gift"></button>
+        <button class="hotspot no-hotspot" id="noButton" aria-label="No, don't open the gift"></button>
       </div>
-
-      <p class="instruction">Click the envelope to open it!</p>
-      <button id="openButton" class="main-btn">Open My Letter ♡</button>
     </section>
 
-    <section id="letterPage" class="page">
+    <!-- 2. Envelope -->
+    <section class="screen" id="envelope" aria-label="A letter for you">
+      <img class="screen-art" src="assets/envelope.webp" alt="">
+      <button class="envelope-hotspot" id="openEnvelope" aria-label="Open the envelope"></button>
+      
+    </section>
+
+    <section class="screen letter-screen" id="letter" aria-label="Personal letter">
       <div class="letter-paper">
-
-        <div class="letter-header">
-          <span>A LETTER FOR YOU</span>
-          <span>♡</span>
-        </div>
-
-        <h2>Dear Loriannn,</h2>
-
-        <div class="writing-area">
-          <svg id="penSvg" viewBox="0 0 500 45" preserveAspectRatio="none">
-            <path id="penPath"
-              d="M5 35 Q15 5 25 30 T50 25 T75 30 T100 20 T125 30 T150 20 T175 30 T200 20 T225 30 T250 20 T275 30 T300 20 T325 30 T350 20 T375 30 T400 20 T425 30 T450 20 T480 30"
-              fill="none"
-              stroke="#8251b5"
-              stroke-width="2"
-              stroke-linecap="round"/>
-          </svg>
-
-          <div id="confession" class="confession"></div>
-        </div>
-
-        <div class="signature">
-          <p>From </p>
-          <span>Cyyy♡</span>
-        </div>
-
-        <div class="letter-footer">
-          <p>💜 Thank you for reading.</p>
-          <button id="revealButton" class="secondary-btn">Finish writing</button>
-        </div>
-
+        <div class="letter-topline">A little something for you</div>
+        <h1>Hiii, Lorian!</h1>
+        <article class="letter-copy" id="letterText">
+          <p>HIII LORIANNN, IF YOU'RE SEEING THIS, I WANT TO SAY SOMETHING THAT I'VE BEEN KEEPING FOR A WHILE NOW</p>
+          <p>I LIKE YOU MORE THAN A FRIEND. TBH, HINDI KO ALAM KUNG KAILAN O PAANO NANGYARI TO. HINDI NAMAN SIYA BIGLAAN. IT JUST HAPPENED SLOWLY HANGGANG SA DUMATING YUNG POINT NA HINDI KO NA MA-DENY SA SARILI KO NA YOU'RE IMPORTANT TO ME. I THINK ONE OF THE REASONS KUNG BAKIT KITA NAGUSTUHAN IS I HAVE A SOFT SPOT FOR YOU. THERE'S JUST SOMETHING ABOUT YOU THAT MAKES ME FEEL DIFFERENT. KAHIT NGA SIMPLENG BAGAY NA GINAGAWA MO, BIG DEAL NA SA AKIN YON AND IT MAKES ME HAPPY.</p>
+          <p>I'M NOT TELLING YOU THIS KASI NAG-E-EXPECT AKO NG SOMETHING IN RETURN. GUSTO KO LANG NA MAGING HONEST AND DIRECT SA KUNG ANO ANG NARARAMDAMAN KO..... IF YOU DON'T FEEL THE SAME WAY, THAT'S COMPLETELY OKAY. I RESPECT YOUR FEELINGS TOWARDS ME.</p>
+          <p>THANK YOU FOR BEING MY SAFE PLACE, C</p>
+        </article>
+        <button class="primary-button" id="toSong">Continue <span aria-hidden="true">→</span></button>
       </div>
     </section>
 
-    <section id="ending" class="page">
+    <!-- 4. Dedicated song -->
+    <section class="screen song-screen" id="song" aria-label="Song dedicated to you">
+      <div class="song-panel">
+        <h2>THIS SONG IS DEDICATED FOR U</h2>
+        <div class="video-frame">
+          <!-- Replace VIDEO_ID with the YouTube video's ID to embed the exact video. -->
+          <iframe id="songVideo" src="https://www.youtube-nocookie.com/embed/VIDEO_ID?rel=0"
+            title="A song dedicated for you" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="audio-card">
+          <p>♡ a song for you ♡</p>
+          <audio id="dedicatedSong" controls preload="metadata">
+            <source src="assets/aphrodite-the-ridleys.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+        <button class="reveal-button" id="revealExplanation">
+          TAP TO REVEAL SOMETHING
+        </button>
+
+        <div class="song-explanation hidden" id="songExplanation">
+          <p>
+            I chose this song because it carries feelings
+            that I sometimes find difficult to put into words.
+            I hope that as you listen to it, you'll understand
+            a little more about why I dedicated this song to you.
+          </p>
+        </div>
+
+        <button class="reveal-button hidden" id="revealFinal">
+          TAP THIS TO CONTINUE
+        </button>
+      </div>
+    </section>
+
+    <!-- 5. Ending -->
+    <section class="screen ending-screen" id="ending" aria-label="Final message">
       <div class="ending-card">
-        <div class="big-heart">💜</div>
-        <h1>That's all for now!</h1>
-        <p>Thank you for taking the time to read my letter.</p>
-        <p class="ending-small">Whatever your answer is, I'll respect it.</p>
-        <button class="main-btn" onclick="restartWebsite()">Read Again ♡</button>
+        <div class="tiny-heart">♡</div>
+        <p class="ending-kicker">one last thing...</p>
+        <h2>Thank you for taking the time to read this.</h2>
+        <p>No matter what your answer is, I hope this made you smile. Take your time. No pressure. ♡</p>
+        <button class="primary-button" id="replay">Replay from the beginning ↺</button>
       </div>
     </section>
 
+    <section class="screen error-screen" id="error" aria-label="Try again">
+      <div class="error-frame">
+        <img class="screen-art" src="assets/error.webp" alt="">
+        <button class="error-ok" id="errorOk" aria-label="Okay, go back"></button>
+      </div>
+    </section>
   </main>
 
-    <audio id="backgroundMusic" loop preload="auto">
-        <source src="Aphrodite - The Ridleys (Lyrics).mp3" type="audio/mpeg">
-    </audio>    
-
+  <div class="transition-curtain" id="curtain" aria-hidden="true"></div>
+  <audio id="clickSound" preload="auto">
+    <!-- Optional: add your own short click sound file as assets/click.mp3 -->
+    <source src="assets/click.mp3" type="audio/mpeg">
+  </audio>
   <script src="script.js"></script>
 </body>
 </html>
