@@ -1,17 +1,15 @@
-const screens = [...document.querySelectorAll(".screen")];
 const curtain = document.getElementById("curtain");
-const clickSound = document.getElementById("clickSound");
-
-function playClick() {
-  if (!clickSound) return;
-  clickSound.currentTime = 0;
-  clickSound.play().catch(() => {});
-}
 
 function goTo(id) {
+  const song = document.getElementById("dedicatedSong");
+  if (id !== "song" && song) {
+    song.pause();
+    song.currentTime = 0;
+  }
+
   const next = document.getElementById(id);
   if (!next || next.classList.contains("active")) return;
-  playClick();
+
   curtain.classList.remove("play");
   void curtain.offsetWidth;
   curtain.classList.add("play");
@@ -27,32 +25,33 @@ function goTo(id) {
 
 document.getElementById("yesButton").addEventListener("click", () => goTo("envelope"));
 document.getElementById("noButton").addEventListener("click", () => goTo("error"));
+
 document.getElementById("openEnvelope").addEventListener("click", () => {
   goTo("letter");
-
   setTimeout(() => {
     typeWriter(document.getElementById("letterText"), 35);
   }, 500);
 });
+
 document.getElementById("toSong").addEventListener("click", () => {
   goTo("song");
   const song = document.getElementById("dedicatedSong");
   if (song) song.play().catch(() => {});
 });
+
 document.getElementById("revealFinal").addEventListener("click", () => goTo("ending"));
 document.getElementById("errorOk").addEventListener("click", () => goTo("invitation"));
 document.getElementById("replay").addEventListener("click", () => goTo("invitation"));
+
 const revealExplanation = document.getElementById("revealExplanation");
 const songExplanation = document.getElementById("songExplanation");
 const revealFinal = document.getElementById("revealFinal");
 
 revealExplanation.addEventListener("click", () => {
   songExplanation.classList.remove("hidden");
-
   requestAnimationFrame(() => {
     songExplanation.classList.add("show");
   });
-
   revealExplanation.classList.add("hidden");
   revealFinal.classList.remove("hidden");
 });
@@ -63,7 +62,8 @@ function typeWriter(element, speed = 35) {
   const paragraphs = [...element.querySelectorAll("p")];
 
   paragraphs.forEach(p => {
-    p.dataset.fullText = p.textContent;
+    // save the original text only once, so Replay still works
+    if (!p.dataset.fullText) p.dataset.fullText = p.textContent;
     p.textContent = "";
   });
 
