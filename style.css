@@ -84,7 +84,6 @@ button { font: inherit; cursor: pointer; }
 
 .error-screen { padding: 0; }
 
-/* Same size as the contained 16:9 image, on any screen shape */
 .error-frame {
   position: relative;
   width: min(100vw, calc(100svh * 16 / 9));
@@ -112,10 +111,7 @@ button { font: inherit; cursor: pointer; }
 @media (max-width: 700px) {
   #experience { min-height: 520px; }
 }
-  /* Keep the complete desktop artwork visible on narrow screens. */
+
   .screen-art {
     object-fit: contain;
   }
-
-  /* Keep the YES/NO hotspots aligned with the 16:9 artwork,
-     rather than stretching them across the portrait screen. */

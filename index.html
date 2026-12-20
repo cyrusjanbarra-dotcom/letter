@@ -12,7 +12,7 @@
 </head>
 <body>
   <main id="experience">
-    <!-- 1. Gift invitation -->
+    
     <section class="screen active" id="invitation" aria-label="Gift invitation">
       <img class="screen-art" src="invitation.webp" alt="">
       <div class="hotspot-buttons" aria-label="Choose whether to open the gift">
@@ -21,7 +21,6 @@
       </div>
     </section>
 
-    <!-- 2. Envelope -->
     <section class="screen" id="envelope" aria-label="A letter for you">
       <img class="screen-art" src="assets/envelope.webp" alt="">
       <button class="envelope-hotspot" id="openEnvelope" aria-label="Open the envelope"></button>
@@ -33,7 +32,7 @@
         <div class="letter-topline">A little something for you</div>
         <h1>Hiii, Lorian!</h1>
         <article class="letter-copy" id="letterText">
-          <p>HIII LORIANNN, IF YOU'RE SEEING THIS, I WANT TO SAY SOMETHING THAT I'VE BEEN KEEPING FOR A WHILE NOW</p>
+          <p>IF YOU'RE SEEING THIS, I WANT TO SAY SOMETHING THAT I'VE BEEN KEEPING FOR A WHILE NOW</p>
           <p>I LIKE YOU MORE THAN A FRIEND. TBH, HINDI KO ALAM KUNG KAILAN O PAANO NANGYARI TO. HINDI NAMAN SIYA BIGLAAN. IT JUST HAPPENED SLOWLY HANGGANG SA DUMATING YUNG POINT NA HINDI KO NA MA-DENY SA SARILI KO NA YOU'RE IMPORTANT TO ME. I THINK ONE OF THE REASONS KUNG BAKIT KITA NAGUSTUHAN IS I HAVE A SOFT SPOT FOR YOU. THERE'S JUST SOMETHING ABOUT YOU THAT MAKES ME FEEL DIFFERENT. KAHIT NGA SIMPLENG BAGAY NA GINAGAWA MO, BIG DEAL NA SA AKIN YON AND IT MAKES ME HAPPY.</p>
           <p>I'M NOT TELLING YOU THIS KASI NAG-E-EXPECT AKO NG SOMETHING IN RETURN. GUSTO KO LANG NA MAGING HONEST AND DIRECT SA KUNG ANO ANG NARARAMDAMAN KO..... IF YOU DON'T FEEL THE SAME WAY, THAT'S COMPLETELY OKAY. I RESPECT YOUR FEELINGS TOWARDS ME.</p>
           <p>THANK YOU FOR BEING MY SAFE PLACE, C</p>
@@ -42,12 +41,10 @@
       </div>
     </section>
 
-    <!-- 4. Dedicated song -->
     <section class="screen song-screen" id="song" aria-label="Song dedicated to you">
       <div class="song-panel">
         <h2>THIS SONG IS DEDICATED FOR U</h2>
         <div class="video-frame">
-          <!-- Replace VIDEO_ID with the YouTube video's ID to embed the exact video. -->
           <iframe id="songVideo" src="https://www.youtube-nocookie.com/embed/VIDEO_ID?rel=0"
             title="A song dedicated for you" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
@@ -76,7 +73,6 @@
       </div>
     </section>
 
-    <!-- 5. Ending -->
     <section class="screen ending-screen" id="ending" aria-label="Final message">
       <div class="ending-card">
         <div class="tiny-heart">♡</div>
@@ -97,7 +93,7 @@
 
   <div class="transition-curtain" id="curtain" aria-hidden="true"></div>
   <audio id="clickSound" preload="auto">
-    <!-- Optional: add your own short click sound file as assets/click.mp3 -->
+  
     <source src="assets/click.mp3" type="audio/mpeg">
   </audio>
   <script src="script.js"></script>
