@@ -73,7 +73,38 @@ button { font: inherit; cursor: pointer; }
 .song-panel h2 { font: 800 clamp(25px,4vw,52px) "DM Sans",sans-serif; margin: 0 0 16px; }
 .video-frame { width: 100%; aspect-ratio: 16/9; background: #211b25; box-shadow: 0 14px 35px #57227c66; }
 .video-frame iframe { width: 100%; height: 100%; border: 0; }
-.reveal-button { margin-top: 22px; background: white; color: #8236bc; box-shadow: 0 5px 0 #d5b4f1; text-decoration: underline; }
+.reveal-button { 
+  margin-top: 22px; 
+  background: white; 
+  color: #8236bc;
+  box-shadow: 0 5px 0 #d5b4f1; 
+  text-decoration: underline; 
+}
+
+/* Hide elements until they are revealed */
+.hidden {
+  display: none !important;
+}
+
+/* Song explanation */
+.song-explanation {
+  margin: 22px auto;
+  padding: 20px;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  color: white;
+  line-height: 1.8;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.song-explanation.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 
 .ending-screen { background: linear-gradient(135deg,#e7d5ff,#a34cdb); }
 .ending-card { width: min(620px,92vw); text-align: center; padding: clamp(26px,5vw,55px); background: #fffdfd; border: 8px solid #d7b8f5; box-shadow: 12px 12px 0 #67319a55; }
@@ -115,3 +146,31 @@ button { font: inherit; cursor: pointer; }
   .screen-art {
     object-fit: contain;
   }
+
+  .album-link {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  margin: 20px auto;
+  text-align: center;
+  text-decoration: none;
+}
+
+.album-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.album-link:hover .album-cover {
+  transform: scale(1.03);
+}
+
+.album-hint {
+  color: #a66acb;
+  font-size: 13px;
+  margin-top: 12px;
+}
